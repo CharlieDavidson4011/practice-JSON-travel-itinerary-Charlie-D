@@ -1,0 +1,84 @@
+{
+    "tripName": "European Summer Adventure 2025",
+    "traveler": {
+        "name": "Alexandra Rivera",
+        "contact": {
+            "email": "alex.rivera@example.com",
+            "phone": "+1‑234‑567‑8901"
+        }
+    },
+    "destinations": [
+        {
+            "location": "Barcelona, Spain",
+            "arrivalDate": "2025-06-10",
+            "departureDate": "2025-06-14",
+            "activities": [
+                {
+                    "title": "Visit the Eiffel Tower",
+                    "time": "09:00 AM"
+                },
+                {
+                    "title": "Louvre Museum Tour",
+                    "time": "01:00 PM"
+                },
+                {
+                    "title": "Evening Seine River Cruise",
+                    "time": "07:30 PM"
+                }
+            ]
+        },
+        {
+            "location": "Rome, Italy",
+            "arrivalDate": "2025-06-15",
+            "departureDate": "2025-06-19",
+            "activities": [
+                {
+                    "title": "Colosseum Guided Tour",
+                    "time": "10:00 AM"
+                },
+                {
+                    "title": "Vatican Museums and Sistine Chapel",
+                    "time": "01:00 PM"
+                },
+                {
+                    "title": "Gelato Tasting in Trastevere",
+                    "time": "05:00 PM"
+                }
+            ]
+        },
+        {
+            "location": "Barcelona, Spain",
+            "arrivalDate": "2025-06-20",
+            "departureDate": "2025-06-24",
+            "activities": [
+                {
+                    "title": "Sagrada Familia Visit",
+                    "time": "11:00 AM"
+                },
+                {
+                    "title": "Park Güell Walk",
+                    "time": "02:00 PM"
+                },
+                {
+                    "title": "Tapas Dinner in El Born",
+                    "time": "08:00 PM"
+                }
+            ]
+        }
+    ],
+    "notes": {
+        "travelStyle": "Leisurely yacht travel",
+        "budget": "High End",
+        "preferences": {
+            "food": [
+                "local cuisine",
+                "street food"
+            ],
+            "transport": [
+                "yacht",
+                "metro"
+            ],
+            "accommodation": "yacht quarters"
+        }
+    }
+}
